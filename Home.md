@@ -14,8 +14,8 @@
 * [[git clone]] 복제 
 
 ## ol 숫자
-*[[li]] list
+*[[li]]
 ## ul 동그라미
 ## dl
-*[[dt]] date tatle
+*[[dt]] date title
 *[[dd]] date explain
