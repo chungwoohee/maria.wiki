@@ -13,6 +13,13 @@
 * [[git push]] 
 * [[git clone]] 
 
+## [[github]] 단축키
+* [[Ctrl+S]]
+* [[Ctrl+D]]
+* [[Ctrl]]
+* [[Ctrl+Alt+Q]]
+* [[Ctrl+/]]
+
 ## HTML TAG
 * [[head]]
 * [[meta]]
@@ -34,10 +41,3 @@
 **[[ol]]
 **[[ul]]
 * [[HTML 주석]]
-
-## [[github]] 단축키
-* [[Ctrl+S]]
-* [[Ctrl+D]]
-* [[Ctrl]]
-* [[Ctrl+Alt+Q]]
-* [[Ctrl+/]]
