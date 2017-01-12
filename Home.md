@@ -18,6 +18,7 @@
 * [[Ctrl+D]]
 * [[Ctrl+Alt+Q]]
 * [[Ctrl+/]]
+* [[Ctrl+D+H]]
 
 ## HTML TAG
 * [[head]]
