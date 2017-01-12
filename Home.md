@@ -17,5 +17,5 @@
 *[[li]]
 ## ul 동그라미
 ## dl
-*[[dt]] date title
-*[[dd]] date explain
+*[[dt]] data title
+*[[dd]] data explain
