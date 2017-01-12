@@ -15,12 +15,14 @@
 
 ## HTML TAG
 * [[head]]
+* [[meta]]
+* [[title]]
 * [[body]]
 * [[div]]
 * [[h]]
-* [[ol]] 숫자
+* [[ol]]
 * [[li]]
-* [[ul]] 동그라미
+* [[ul]]
 * [[dl]]
 * [[dt]] 
 *[[dd]] 
