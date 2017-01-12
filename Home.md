@@ -13,9 +13,9 @@
 * [[git push]]
 * [[git clone]] 복제 
 
-## ol
-*[[li]]
-## ul
+## ol 숫자
+*[[li]] list
+## ul 동그라미
 ## dl
-*[[dt]]
-*[[dd]]
+*[[dt]] date tatle
+*[[dd]] date explain
