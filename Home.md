@@ -13,7 +13,7 @@
 * [[git push]] 
 * [[git clone]] 
 
-## [[github]] 단축키
+## [[ATOM]] 단축키
 * [[Ctrl+S]]
 * [[Ctrl+D]]
 * [[Ctrl+Alt+Q]]
