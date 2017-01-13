@@ -20,7 +20,7 @@
 * [[Ctrl+/]]
 * [[Ctrl+Shift+H]]
 
-## HTML TAG
+## HTML TEXT TAG
 * [[head]]
 * [[meta]]
 * [[title]]
@@ -34,6 +34,20 @@
 * [[dl]]
 * [[dt]] 
 * [[dd]] 
+*[[strong]]
+*[[b]]
+*[[em]]
+*[[i]]
+*[[del]]
+*[[ins]]
+*[[sup]]
+*[[sub]]
+*[[u]]
+*[[q]]
+*[[mark]]
+*[[abbr]]
+
+
 
 ## HTML SOURCE 구조
 * [[HTML 문서]]
