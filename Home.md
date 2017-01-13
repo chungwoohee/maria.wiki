@@ -20,6 +20,7 @@
 * [[Ctrl+/]]
 * [[Ctrl+Shift+H]]
 * [[Ctrl+Shift+P]]
+* [[Ctrl+Alt+O]]
 
 ## HTML TEXT TAG
 * [[head]]
