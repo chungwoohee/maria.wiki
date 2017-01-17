@@ -58,7 +58,10 @@
 ## HTML IMAGE
 * [[img]]
 * [[alt]]
-* [[map]]
+* [[usemap]]
+
+## Entity Code
+* [[entity code]]
 
 ## HTML SOURCE 구조
 * [[HTML 문서]]
