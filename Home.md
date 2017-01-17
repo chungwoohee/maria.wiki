@@ -23,6 +23,7 @@
 * [[Ctrl+Alt+O]]
 * [[Ctrl+F]]
 * [[Ctrl+\]]
+
 ## HTML TEXT TAG
 * [[head]]
 * [[meta]]
