@@ -21,7 +21,8 @@
 * [[Ctrl+Shift+H]]
 * [[Ctrl+Shift+P]]
 * [[Ctrl+Alt+O]]
-
+* [[Ctrl+F]]
+* [[Ctrl+\]]
 ## HTML TEXT TAG
 * [[head]]
 * [[meta]]
