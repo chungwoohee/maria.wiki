@@ -80,7 +80,7 @@
 ## CSS
 * [[syntax]]
 * [[colors]]
-* [[backgrounds]]]
+* [[backgrounds]]
 * [[borders]]
 * [[Margins]]
 * [[paddings]]
