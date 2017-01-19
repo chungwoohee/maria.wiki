@@ -79,7 +79,7 @@
 
 ## CSS
 * [[syntax]]
-* [[colors]
+* [[colors]]
 * [[backgrounds]]]
 * [[borders]]
 * [[Margins]]
